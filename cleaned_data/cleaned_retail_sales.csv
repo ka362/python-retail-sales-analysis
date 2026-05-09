@@ -1,0 +1,17 @@
+order_id,customer_name,city,product,category,order_date,quantity,unit_price,sales,profit,payment_mode
+1001,Ram Kumar,Chennai,Laptop,Electronics,2025-01-10,1.0,55000.0,55000,8000,Credit Card
+1002,Anu Priya,Bangalore,Mobile,Electronics,2025-01-11,2.0,20000.0,40000,5000,UPI
+1003,Kiran Raj,Hyderabad,Headphones,Electronics,2025-01-12,3.0,2000.0,6000,1200,Cash
+1004,Sita Devi,nan,Washing Machine,Home Appliances,2025-01-13,1.0,30000.0,30000,4000,Credit Card
+1006,Arun Kumar,Chennai,Refrigerator,Home Appliances,2025-01-15,1.0,25000.0,25000,3500,UPI
+1007,Meena Sharma,Delhi,Sofa,Furniture,2025-01-16,2.0,15000.0,30000,5000,Cash
+1008,Rohit Verma,Pune,Table,Furniture,2025-01-17,1.0,7000.0,7000,1000,Credit Card
+1009,Divya Nair,Kochi,Chair,Furniture,2025-01-18,4.0,2000.0,8000,1500,UPI
+1010,Amit Patel,Ahmedabad,Laptop,Electronics,2025-01-19,1.0,55000.0,55000,8500,Credit Card
+1011,Ram Kumar,Chennai,Laptop,Electronics,2025-01-10,1.0,55000.0,55000,8000,Credit Card
+1012,nan,Mumbai,Mobile,Electronics,2025-01-20,2.0,18000.0,36000,4500,UPI
+1014,Karthik Raja,Chennai,Keyboard,Electronics,2025-01-22,2.0,1500.0,3000,500,nan
+1017,Neha Sharma,Hyderabad,Printer,Electronics,2025-01-25,2.0,9000.0,18000,2500,Credit Card
+1018,Vinay Kumar,nan,Microwave,Home Appliances,2025-01-26,1.0,15000.0,15000,2200,UPI
+1019,Harish Rao,Bangalore,Laptop,Electronics,2025-01-27,1.0,60000.0,60000,9000,Credit Card
+1020,Asha Devi,Chennai,Tablet,Electronics,2025-01-28,2.0,15000.0,30000,4000,Cash

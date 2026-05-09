@@ -1,0 +1,74 @@
+1. What is NumPy?
+NumPy is a Python library used for numerical calculations and array operations.
+
+2. What is Pandas?
+Pandas is a Python library used for data analysis and working with tabular data.
+
+3. What is a DataFrame?
+A DataFrame is a table-like structure in Pandas with rows and columns.
+
+4. What is a Series?
+A Series is a single column of data in Pandas.
+
+5. What is read_csv()?
+read_csv() is used to load CSV data into a Pandas DataFrame.
+
+6. What is head()?
+head() displays the first 5 rows of a DataFrame.
+
+7. What is shape?
+shape shows the number of rows and columns.
+
+8. What is info()?
+info() shows column names, non-null counts, and data types.
+
+9. What is isnull()?
+isnull() checks missing values.
+
+10. What is fillna()?
+fillna() fills missing values.
+
+11. What is dropna()?
+dropna() removes rows or columns with missing values.
+
+12. What is drop_duplicates()?
+It removes duplicate rows.
+
+13. What is astype()?
+astype() changes the data type of a column.
+
+14. What is pd.to_numeric()?
+It converts data into numeric format.
+
+15. What is errors='coerce'?
+It converts invalid values into NaN instead of throwing error.
+
+16. What is pd.to_datetime()?
+It converts date values into datetime format.
+
+17. What is groupby()?
+groupby() groups data based on one or more columns.
+
+18. What is aggregation?
+Aggregation means summarizing data using sum, mean, count, max, min.
+
+19. What is Matplotlib?
+Matplotlib is used to create basic static charts.
+
+20. What is Seaborn?
+Seaborn is used for advanced statistical visualizations.
+
+21. What is Plotly?
+Plotly is used to create interactive charts.
+
+22. What is EDA?
+EDA means Exploratory Data Analysis. It helps understand patterns in data.
+
+23. Why do we remove extra spaces?
+To avoid mismatches like "Chennai" and " Chennai " being treated differently.
+
+24. Why do we handle null values?
+Null values can affect analysis and calculations.
+
+25. Why do we convert data types?
+Correct data types are needed for calculations and date operations.

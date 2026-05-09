@@ -1,0 +1,155 @@
+1. Load CSV using Pandas
+
+import pandas as pd
+
+df = pd.read_csv("data/retail_sales.csv")
+print(df.head())
+
+
+2. Check number of rows and columns
+
+print(df.shape)
+
+
+3. Display column names
+
+print(df.columns)
+
+
+4. Check missing values
+
+print(df.isnull().sum())
+
+
+5. Remove spaces from text columns
+
+for column in df.select_dtypes(include="object").columns:
+    df[column] = df[column].astype(str).str.strip()
+
+
+6. Replace blank values with NaN
+
+df.replace("", pd.NA, inplace=True)
+
+
+7. Fill missing city values
+
+df["city"] = df["city"].fillna("Unknown")
+
+
+8. Remove rows with missing customer name
+
+df = df.dropna(subset=["customer_name"])
+
+
+9. Remove duplicate rows
+
+df = df.drop_duplicates()
+
+
+10. Convert order_date to datetime
+
+df["order_date"] = pd.to_datetime(df["order_date"], errors="coerce")
+
+
+11. Convert sales column to number
+
+df["sales"] = pd.to_numeric(df["sales"], errors="coerce")
+
+
+12. Remove invalid rows after conversion
+
+df = df.dropna(subset=["order_date", "sales", "profit"])
+
+
+13. Remove negative profit rows
+
+df = df[df["profit"] >= 0]
+
+
+14. Calculate total sales
+
+total_sales = df["sales"].sum()
+print(total_sales)
+
+
+15. Calculate total profit
+
+total_profit = df["profit"].sum()
+print(total_profit)
+
+
+16. Calculate average sales
+
+average_sales = df["sales"].mean()
+print(average_sales)
+
+
+17. Category-wise sales
+
+category_sales = df.groupby("category")["sales"].sum()
+print(category_sales)
+
+
+18. City-wise sales sorted highest first
+
+city_sales = df.groupby("city")["sales"].sum().sort_values(ascending=False)
+print(city_sales)
+
+
+19. Top 5 products by sales
+
+top_products = df.groupby("product")["sales"].sum().sort_values(ascending=False).head(5)
+print(top_products)
+
+
+20. Payment mode count
+
+payment_count = df["payment_mode"].value_counts()
+print(payment_count)
+
+
+21. Create Matplotlib bar chart
+
+import matplotlib.pyplot as plt
+
+category_sales = df.groupby("category")["sales"].sum()
+category_sales.plot(kind="bar")
+plt.title("Category Wise Sales")
+plt.xlabel("Category")
+plt.ylabel("Sales")
+plt.savefig("charts/matplotlib/category_sales.png")
+
+
+22. Create Seaborn histogram
+
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+sns.histplot(df["profit"], kde=True)
+plt.title("Profit Distribution")
+plt.savefig("charts/seaborn/profit_distribution.png")
+
+
+23. Create Plotly interactive bar chart
+
+import plotly.express as px
+
+city_sales = df.groupby("city")["sales"].sum().reset_index()
+fig = px.bar(city_sales, x="city", y="sales", title="City Wise Sales")
+fig.write_html("charts/plotly/city_sales.html")
+
+
+24. Save cleaned data
+
+df.to_csv("cleaned_data/cleaned_retail_sales.csv", index=False)
+
+
+25. Basic NumPy array example
+
+import numpy as np
+
+sales_array = np.array(df["sales"])
+print(sales_array.mean())
+print(sales_array.max())
+print(sales_array.min())
